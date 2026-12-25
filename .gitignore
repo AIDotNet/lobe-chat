@@ -60,4 +60,6 @@ sitemap*.xml
 robots.txt
 
 *.patch
-*.pdf
+*.
+
+.serena

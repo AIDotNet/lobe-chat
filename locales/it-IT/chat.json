@@ -40,7 +40,7 @@
     "all": "Tutti i contenuti",
     "allFiles": "Tutti i file",
     "allKnowledgeBases": "Tutte le basi di conoscenza",
-    "disabled": "La modalità di distribuzione attuale non supporta le conversazioni con la base di conoscenza. Per utilizzare questa funzione, passare alla distribuzione del database server o utilizzare il servizio LobeChat Cloud.",
+    "disabled": "La modalità di distribuzione attuale non supporta le conversazioni con la base di conoscenza. Per utilizzare questa funzione, passare alla distribuzione del database server o utilizzare il servizio ViaGPT Cloud.",
     "library": {
       "action": {
         "add": "Aggiungi",

@@ -55,7 +55,7 @@
     "and": "e",
     "feedback": {
       "action": "Condividi feedback",
-      "desc": "Ogni tua idea e suggerimento è prezioso per noi, non vediamo l'ora di conoscere la tua opinione! Contattaci per fornire feedback sulle funzionalità del prodotto e sull'esperienza utente, aiutandoci a migliorare LobeChat.",
+      "desc": "Ogni tua idea e suggerimento è prezioso per noi, non vediamo l'ora di conoscere la tua opinione! Contattaci per fornire feedback sulle funzionalità del prodotto e sull'esperienza utente, aiutandoci a migliorare ViaGPT.",
       "title": "Condividi il tuo prezioso feedback su GitHub"
     },
     "later": "Più tardi",
@@ -203,9 +203,9 @@
   "telemetry": {
     "allow": "Consenti",
     "deny": "Rifiuta",
-    "desc": "Speriamo di acquisire in modo anonimo le tue informazioni sull'uso per aiutarci a migliorare LobeChat e offrirti un'esperienza prodotto migliore. Puoi disattivarlo in qualsiasi momento in Impostazioni - Informazioni su.",
+    "desc": "Speriamo di acquisire in modo anonimo le tue informazioni sull'uso per aiutarci a migliorare ViaGPT e offrirti un'esperienza prodotto migliore. Puoi disattivarlo in qualsiasi momento in Impostazioni - Informazioni su.",
     "learnMore": "Ulteriori informazioni",
-    "title": "Aiuta LobeChat a migliorare"
+    "title": "Aiuta ViaGPT a migliorare"
   },
   "temp": "Temporaneo",
   "terms": "Termini di servizio",

@@ -4,7 +4,7 @@ import { appEnv } from '@/config/app';
 import { OFFICIAL_URL, OG_URL } from '@/const/url';
 import { translation } from '@/server/translation';
 
-const title = 'LobeChat';
+const title = 'ViaGPT';
 
 const BASE_PATH = appEnv.NEXT_PUBLIC_BASE_PATH;
 
@@ -21,9 +21,9 @@ export const generateMetadata = async (): Promise<Metadata> => {
     },
     description: t('chat.description'),
     icons: {
-      apple: '/apple-touch-icon.png?v=1',
-      icon: '/favicon.ico?v=1',
-      shortcut: '/favicon-32x32.ico?v=1',
+      apple: '/apple-touch-icon.png?v=2',
+      icon: '/favicon.ico?v=2',
+      shortcut: '/favicon-32x32.ico?v=2',
     },
     manifest: noManifest ? undefined : '/manifest.json',
     metadataBase: new URL(OFFICIAL_URL),
@@ -45,7 +45,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     },
     title: {
       default: t('chat.title'),
-      template: '%s · LobeChat',
+      template: '%s · ViaGPT',
     },
     twitter: {
       card: 'summary_large_image',

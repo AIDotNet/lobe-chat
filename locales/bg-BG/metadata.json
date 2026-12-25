@@ -1,7 +1,7 @@
 {
   "chat": {
-    "description": "LobeChat предлага най-доброто използване на ChatGPT, OLLaMA, Gemini, Claude WebUI",
-    "title": "LobeChat: Личен инструмент за ефективност на LLM, даващ по-умен мозък"
+    "description": "ViaGPT предлага най-доброто използване на ChatGPT, OLLaMA, Gemini, Claude WebUI",
+    "title": "ViaGPT: Личен инструмент за ефективност на LLM, даващ по-умен мозък"
   },
   "market": {
     "description": "Създаване на съдържание, копирайтинг, въпроси и отговори, генериране на изображения, генериране на видео, генериране на глас, интелигентен агент, автоматизирани работни процеси, персонализирайте си собствения AI / GPTs / OLLaMA интелигентен асистент",
@@ -12,7 +12,7 @@
     "title": "Пазар на добавки"
   },
   "welcome": {
-    "description": "LobeChat предлага най-доброто използване на ChatGPT, OLLaMA, Gemini, Claude WebUI",
-    "title": "Добре дошли в LobeChat: Личен инструмент за ефективност на LLM, даващ по-умен мозък"
+    "description": "ViaGPT предлага най-доброто използване на ChatGPT, OLLaMA, Gemini, Claude WebUI",
+    "title": "Добре дошли в ViaGPT: Личен инструмент за ефективност на LLM, даващ по-умен мозък"
   }
 }

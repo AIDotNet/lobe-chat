@@ -40,7 +40,7 @@
     "all": "Alle inhoud",
     "allFiles": "Alle bestanden",
     "allKnowledgeBases": "Alle kennisbanken",
-    "disabled": "De huidige implementatiemodus ondersteunt geen kennisbankgesprekken. Schakel over naar serverdatabase-implementatie of gebruik de LobeChat Cloud-service om dit te gebruiken.",
+    "disabled": "De huidige implementatiemodus ondersteunt geen kennisbankgesprekken. Schakel over naar serverdatabase-implementatie of gebruik de ViaGPT Cloud-service om dit te gebruiken.",
     "library": {
       "action": {
         "add": "Toevoegen",

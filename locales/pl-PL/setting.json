@@ -12,7 +12,7 @@
   },
   "analytics": {
     "telemetry": {
-      "desc": "Poprzez wybór wysyłania danych telemetrycznych możesz pomóc nam poprawić ogólny użytkowy interfejs LobeChat",
+      "desc": "Poprzez wybór wysyłania danych telemetrycznych możesz pomóc nam poprawić ogólny użytkowy interfejs ViaGPT",
       "title": "Wysyłanie anonimowych danych użytkowych"
     },
     "title": "Analiza danych"
@@ -70,11 +70,11 @@
           "title": "Nazwa wyświetlana modelu"
         },
         "files": {
-          "extra": "Obecna implementacja przesyłania plików w LobeChat to tylko tymczasowe rozwiązanie, przeznaczone wyłącznie do własnego użytku. Pełna funkcjonalność przesyłania plików będzie dostępna w przyszłości",
+          "extra": "Obecna implementacja przesyłania plików w ViaGPT to tylko tymczasowe rozwiązanie, przeznaczone wyłącznie do własnego użytku. Pełna funkcjonalność przesyłania plików będzie dostępna w przyszłości",
           "title": "Obsługa przesyłania plików"
         },
         "functionCall": {
-          "extra": "Ta konfiguracja aktywuje tylko możliwość wywoływania funkcji w LobeChat. Możliwość obsługi wywołań funkcji zależy wyłącznie od samego modelu. Proszę przetestować dostępność wywołań funkcji tego modelu",
+          "extra": "Ta konfiguracja aktywuje tylko możliwość wywoływania funkcji w ViaGPT. Możliwość obsługi wywołań funkcji zależy wyłącznie od samego modelu. Proszę przetestować dostępność wywołań funkcji tego modelu",
           "title": "Obsługa wywołań funkcji"
         },
         "id": {
@@ -88,7 +88,7 @@
           "unlimited": "Nieograniczony"
         },
         "vision": {
-          "extra": "Ta konfiguracja aktywuje tylko możliwość przesyłania obrazów w LobeChat. Możliwość rozpoznawania zależy wyłącznie od modelu. Proszę przetestować dostępność rozpoznawania wizyjnego tego modelu",
+          "extra": "Ta konfiguracja aktywuje tylko możliwość przesyłania obrazów w ViaGPT. Możliwość rozpoznawania zależy wyłącznie od modelu. Proszę przetestować dostępność rozpoznawania wizyjnego tego modelu",
           "title": "Obsługa rozpoznawania wizyjnego"
         }
       }
